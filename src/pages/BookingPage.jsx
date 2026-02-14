@@ -395,7 +395,7 @@ export default function BookingPage() {
                       {hotel.description || "Premium hotel amenities and world-class service"}
                     </p>
 
-                    <button className="bg-[#14926d] hover:bg-[#0f7a5b] text-white font-bold text-[11px] py-3.5 px-7 rounded-lg transition duration-200 flex items-center justify-center gap-2 shadow-md uppercase tracking-wider w-full">
+                    <button className="bg-[#14926d] hover:bg-[#0f7a5b] text-white font-bold text-[11px] py-3.5 px-7 rounded-lg transition duration-200 flex items-center justify-center gap-2 shadow-md uppercase tracking-wider w-[50%]">
                       Read More
                       <span className="text-base">↗</span>
                     </button>

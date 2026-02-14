@@ -8,10 +8,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           
-          {/* 1. Logo & Socials */}
           <div className="space-y-6">
             <div className="flex items-center gap-2">
-              <div className="text-3xl">🏢</div> {/* Replace with your actual Logo Icon */}
+              <div className="text-3xl">🏢</div>
               <h3 className="text-2xl font-black tracking-tight">Fixyland</h3>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
@@ -26,7 +25,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* 2. Explore Links */}
+  
           <div>
             <h4 className="text-lg font-bold mb-8 uppercase tracking-wider">Explore</h4>
             <ul className="space-y-4 text-gray-500 text-sm font-medium">
@@ -50,7 +49,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* 4. Newsletter Card */}
+
           <div className="lg:col-span-1">
             <div className="bg-[#1a1a1a] p-8 rounded-2xl shadow-2xl">
               <h4 className="text-xl font-black mb-6 uppercase tracking-tight">Newsletter</h4>
@@ -72,7 +71,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar */}
+
         <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-[12px] text-gray-600">
           <p>© Copyright 2026 Fixyland. All Rights Reserved.</p>
           <div className="flex gap-6">

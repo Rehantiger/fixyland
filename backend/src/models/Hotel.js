@@ -26,6 +26,18 @@ const hotelSchema = new mongoose.Schema(
       type: [String],
       default: [],
     },
+    guests: {
+      type: Number,
+      default: 2,
+    },
+    beds: {
+      type: Number,
+      default: 2,
+    },
+    baths: {
+      type: Number,
+      default: 1,
+    },
   },
   { timestamps: true }
 );

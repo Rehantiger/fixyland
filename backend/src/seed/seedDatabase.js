@@ -36,6 +36,9 @@ const hotelData = [
     rooms: 20,
     image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&h=400&fit=crop',
     amenities: ['WiFi', 'AC', 'TV', 'Minibar', 'Work Desk'],
+    guests: 2,
+    beds: 2,
+    baths: 1,
   },
   {
     name: 'Junior Rooms',
@@ -44,6 +47,9 @@ const hotelData = [
     rooms: 35,
     image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=400&fit=crop',
     amenities: ['WiFi', 'AC', 'TV', 'Work Desk'],
+    guests: 1,
+    beds: 1,
+    baths: 1,
   },
   {
     name: 'Family Rooms',
@@ -52,6 +58,9 @@ const hotelData = [
     rooms: 15,
     image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=500&h=400&fit=crop',
     amenities: ['WiFi', 'AC', 'TV', 'Kitchen', 'Living Area', 'Games'],
+    guests: 4,
+    beds: 2,
+    baths: 2,
   },
 ];
 
@@ -75,6 +84,9 @@ const seedData = async () => {
 
     const hotelCount = await Hotel.countDocuments();
     if (hotelCount === 0) {
+      await Hotel.insertMany(hotelData);
+    } else {
+      await Hotel.deleteMany({});
       await Hotel.insertMany(hotelData);
     }
 
